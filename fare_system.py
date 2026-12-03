@@ -1,6 +1,6 @@
 
 # CS3 Pair Assessment: Fare System
-# Authors: Krischnan Jaiden P. Mahay | Jillian Lara A. Gales
+# Authors: Krischnan Jaiden P. Mahay Developer A | Jillian Lara A. Gales Developer B
 # Section: Grade 9- Sodium
 
 from abc import ABC, abstractmethod
