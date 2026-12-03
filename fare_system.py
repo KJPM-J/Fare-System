@@ -19,14 +19,14 @@ class Vehicle(ABC):
     def set_plate_number(self, plate_number):
         self.__plate_number = plate_number
 
-def get_capacity(self):
-    return self.__capacity
+    def get_capacity(self):
+        return self.__capacity
 
-def set_capacity(self, capacity):
-    if isinstance(capacity, int) and capacity > 0:
-        self.__capacity = capacity
-    else:
-        print("Invalid capacity.")
+    def set_capacity(self, capacity):
+        if isinstance(capacity, int) and capacity > 0:
+            self.__capacity = capacity
+        else:
+            print("Invalid capacity.")
 
     @abstractmethod
     def compute_fare(self, distance_km):
