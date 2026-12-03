@@ -79,4 +79,3 @@ class Tricycle(Vehicle):
 
     def describe(self):
         return f"Tricycle {self.get_plate_number()} | Barangay: {self.__barangay} | Seats: {self.get_capacity()}"
-# ===== Test code (Part 6 only) =====
